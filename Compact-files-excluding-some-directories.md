@@ -1,8 +1,3 @@
-## Compact, Extract, Sync files
-
-### Sync files between two servers.
-```bash
-rsync -avz -e "ssh -p $portNumber" user@remoteip:/path/to/files/ /local/path/
 ```
 ### Compact files
 ```

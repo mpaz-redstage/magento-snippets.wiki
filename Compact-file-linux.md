@@ -1,0 +1,1 @@
+tar -czvf archive.tar.gz /usr/local/something

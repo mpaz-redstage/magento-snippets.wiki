@@ -1,0 +1,1 @@
+https://magento.stackexchange.com/questions/146392/magento2-correct-sequence-to-flush-all-caches-static-files

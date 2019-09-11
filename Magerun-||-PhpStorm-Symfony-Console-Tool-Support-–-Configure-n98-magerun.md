@@ -1,0 +1,1 @@
+https://magerun.net/phpstorm-symfony-console-tool-support-configure-n98-magerun/

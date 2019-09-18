@@ -1,0 +1,1 @@
+/opt/rh/rh-php72/root/usr/bin/php -d memory_limit=-1 ~/n98-magerun.phar db:dump --compression="gzip" --strip="@stripped" --add-time="suffix"

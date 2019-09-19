@@ -19,3 +19,5 @@ https://www.youtube.com/watch?v=kN6KXkTb3U8&feature=youtu.be
 ## Order Management | BigCommerce Tutorials
 https://www.youtube.com/watch?v=xBhPtXAs7Pg&feature=youtu.be   
 
+## Creating Content & Contact Pages | BigCommerce Tutorials  
+https://www.youtube.com/watch?v=FX_ynn-djn4&feature=youtu.be  

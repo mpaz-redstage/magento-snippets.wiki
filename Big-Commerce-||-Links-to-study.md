@@ -3,3 +3,19 @@ https://partners.bigcommerce.com/English/Solutions/training/tech_101.aspx
 
 Platform
 https://support.bigcommerce.com/articles/Public/Logging-Into-Your-Store?_ga=2.48737382.1984316584.1568747087-378923811.1568747087
+
+
+
+***
+## Getting Started with BigCommerce | BigCommerce Tutorials  
+https://www.youtube.com/watch?v=lc9J_49jK9Q&feature=youtu.be  
+
+## Managing Customer Accounts  
+https://www.youtube.com/watch?v=hC50hABBdck&feature=youtu.be  
+
+## Creating Customer Loyalty Groups   
+https://www.youtube.com/watch?v=kN6KXkTb3U8&feature=youtu.be   
+
+## Order Management | BigCommerce Tutorials
+https://www.youtube.com/watch?v=xBhPtXAs7Pg&feature=youtu.be   
+

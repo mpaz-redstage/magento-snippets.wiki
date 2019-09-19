@@ -24,3 +24,6 @@ https://www.youtube.com/watch?v=FX_ynn-djn4&feature=youtu.be
 
 ## Stencil Themes & the Theme Editor | BigCommerce Tutorials  
 https://www.youtube.com/watch?v=yF9ZWkfkG3E&feature=youtu.be
+
+## Carousel & Design Options | BigCommerce Tutorials   
+https://www.youtube.com/watch?v=i8njHiaH264&feature=youtu.be

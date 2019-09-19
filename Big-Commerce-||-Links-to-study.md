@@ -30,3 +30,6 @@ https://www.youtube.com/watch?v=i8njHiaH264&feature=youtu.be
 
 ## Store Settings | BigCommerce Tutorials   
 https://www.youtube.com/watch?v=A6y_U8iKuCI&feature=youtu.be   
+
+## Product Categories | BigCommerce Tutorials   
+https://www.youtube.com/watch?v=_KMh8yqDSlg&feature=youtu.be

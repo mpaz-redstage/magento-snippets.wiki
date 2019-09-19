@@ -21,3 +21,6 @@ https://www.youtube.com/watch?v=xBhPtXAs7Pg&feature=youtu.be
 
 ## Creating Content & Contact Pages | BigCommerce Tutorials  
 https://www.youtube.com/watch?v=FX_ynn-djn4&feature=youtu.be  
+
+## Stencil Themes & the Theme Editor | BigCommerce Tutorials  
+https://www.youtube.com/watch?v=yF9ZWkfkG3E&feature=youtu.be

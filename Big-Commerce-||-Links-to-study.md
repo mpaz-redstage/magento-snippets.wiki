@@ -27,3 +27,6 @@ https://www.youtube.com/watch?v=yF9ZWkfkG3E&feature=youtu.be
 
 ## Carousel & Design Options | BigCommerce Tutorials   
 https://www.youtube.com/watch?v=i8njHiaH264&feature=youtu.be
+
+## Store Settings | BigCommerce Tutorials   
+https://www.youtube.com/watch?v=A6y_U8iKuCI&feature=youtu.be   

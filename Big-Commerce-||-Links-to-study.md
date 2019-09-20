@@ -33,3 +33,6 @@ https://www.youtube.com/watch?v=A6y_U8iKuCI&feature=youtu.be
 
 ## Product Categories | BigCommerce Tutorials   
 https://www.youtube.com/watch?v=_KMh8yqDSlg&feature=youtu.be
+
+## Domain Names & Email | BigCommerce Tutorial
+https://www.youtube.com/watch?v=j__5zeiFi_A&feature=youtu.be

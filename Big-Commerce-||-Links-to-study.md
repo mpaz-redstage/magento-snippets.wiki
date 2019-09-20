@@ -36,3 +36,6 @@ https://www.youtube.com/watch?v=_KMh8yqDSlg&feature=youtu.be
 
 ## Domain Names & Email | BigCommerce Tutorial
 https://www.youtube.com/watch?v=j__5zeiFi_A&feature=youtu.be
+
+## SSL Certificates | BigCommerce Tutorials
+https://www.youtube.com/watch?v=icyNTbvqu-o&feature=youtu.be

@@ -1,4 +1,5 @@
-```php$ftp = new Varien_Io_Sftp();
+```php
+$ftp = new Varien_Io_Sftp();
  
 $ftp->open(array(
     'host' => $this->ftp_host,

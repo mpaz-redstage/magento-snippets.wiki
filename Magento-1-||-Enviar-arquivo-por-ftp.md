@@ -9,4 +9,4 @@ $ftp->open(array(
 
 $flocal = fopen($filenameInfo['complete_path'], 'r');
 $ftp->write($this->ftp_destination_path . $filenameInfo['filename'], $flocal);
-$ftp->close();```
+$ftp->close();```php

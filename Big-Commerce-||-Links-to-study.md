@@ -39,3 +39,6 @@ https://www.youtube.com/watch?v=j__5zeiFi_A&feature=youtu.be
 
 ## SSL Certificates | BigCommerce Tutorials
 https://www.youtube.com/watch?v=icyNTbvqu-o&feature=youtu.be
+
+## Importing & Exporting CSVs | BigCommerce Tutorials  
+https://www.youtube.com/watch?v=4DcsHW2SQL8&feature=youtu.be   

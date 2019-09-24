@@ -45,3 +45,9 @@ https://www.youtube.com/watch?v=4DcsHW2SQL8&feature=youtu.be
 
 ## BigCommerce API Video 1 Introduction  
 https://www.youtube.com/watch?v=LjAs9kEUnco   
+
+## BigCommerce API Video 2 Anatomy of a Request
+https://www.youtube.com/watch?v=pYplslX4eew  
+
+## BigCommerce API Video 3 Authenticating with OAuth and Basic Auth  
+https://www.youtube.com/watch?v=Jfzw7U7SUIA  

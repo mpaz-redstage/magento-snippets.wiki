@@ -1,0 +1,1 @@
+https://magently.com/blog/how-to-create-customers-using-cli-in-magento-2/

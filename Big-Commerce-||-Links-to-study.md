@@ -55,3 +55,5 @@ https://www.youtube.com/watch?v=Jfzw7U7SUIA
 ## BigCommerce API Video 4 Additional Components of OAuth Apps
 https://www.youtube.com/watch?time_continue=99&v=sCFEWanN_q8
 
+## BigCommerce API Video 5 Resources and Subresources   
+https://www.youtube.com/watch?time_continue=2&v=CG_iZrkK_1k   

@@ -56,4 +56,7 @@ https://www.youtube.com/watch?v=Jfzw7U7SUIA
 https://www.youtube.com/watch?time_continue=99&v=sCFEWanN_q8
 
 ## BigCommerce API Video 5 Resources and Subresources   
-https://www.youtube.com/watch?time_continue=2&v=CG_iZrkK_1k   
+https://www.youtube.com/watch?time_continue=2&v=CG_iZrkK_1k  
+
+## BigCommerce API Video 6 Responses  
+https://www.youtube.com/watch?v=IpK5lq-Y_74 

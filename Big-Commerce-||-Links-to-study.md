@@ -60,3 +60,6 @@ https://www.youtube.com/watch?time_continue=2&v=CG_iZrkK_1k
 
 ## BigCommerce API Video 6 Responses  
 https://www.youtube.com/watch?v=IpK5lq-Y_74 
+
+## BigCommerce API Video 7 Webhooks  
+https://www.youtube.com/watch?v=U7Uyr2g9d8Y  

@@ -1,1 +1,0 @@
-php bin/magento customer:user:create --customer-firstname="John" --customer-lastname="Doe" --customer-email="john11@redstage.com" --customer-password="@123123q" --website="1"

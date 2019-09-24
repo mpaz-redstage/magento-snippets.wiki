@@ -51,3 +51,7 @@ https://www.youtube.com/watch?v=pYplslX4eew
 
 ## BigCommerce API Video 3 Authenticating with OAuth and Basic Auth  
 https://www.youtube.com/watch?v=Jfzw7U7SUIA  
+
+## BigCommerce API Video 4 Additional Components of OAuth Apps
+https://www.youtube.com/watch?time_continue=99&v=sCFEWanN_q8
+

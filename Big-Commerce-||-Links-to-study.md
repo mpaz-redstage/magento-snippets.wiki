@@ -66,3 +66,6 @@ https://www.youtube.com/watch?v=U7Uyr2g9d8Y
 
 ## BigCommerce API Video 8 Rate Limits and Best Practices  
 https://www.youtube.com/watch?time_continue=12&v=tChdGJUDIWU  
+
+## Stencil Introduction   
+https://www.youtube.com/watch?v=s5_GjU51h-w  

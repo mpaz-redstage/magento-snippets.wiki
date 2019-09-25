@@ -69,3 +69,8 @@ https://www.youtube.com/watch?time_continue=12&v=tChdGJUDIWU
 
 ## Stencil Introduction   
 https://www.youtube.com/watch?v=s5_GjU51h-w  
+
+## Stencil and the BigCommerce Control Panel  
+https://www.youtube.com/watch?v=d2F6F8LJXzs
+## Installing Stencil CLI for Linux   
+https://www.youtube.com/watch?v=bDyth0sqMJo   

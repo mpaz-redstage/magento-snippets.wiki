@@ -78,3 +78,12 @@ https://www.youtube.com/watch?v=bDyth0sqMJo
 
 ## Customizing a Theme (Part 1) - Config.json and Templates Directory   
 https://www.youtube.com/watch?v=HORseXHq-nI
+
+## Customizing a Theme (Part 2) - Lang and Assets Directories
+https://www.youtube.com/watch?v=OUg8ksWQGA0
+
+## Customizing a Theme (Part 3) - Custom Pages, Fonts, and Icons  
+https://www.youtube.com/watch?v=ZwrVN5QrEZY 
+
+## Theme Editor Customization  
+https://www.youtube.com/watch?v=mdhSLKpTOBY

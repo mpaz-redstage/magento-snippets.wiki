@@ -90,3 +90,6 @@ https://www.youtube.com/watch?v=mdhSLKpTOBY
 
 ## Downloading and Uploading Themes
 https://www.youtube.com/watch?v=SDFh_-Rrnrs
+
+## Edit Theme Files
+https://www.youtube.com/watch?v=waJ1dg_dAh8

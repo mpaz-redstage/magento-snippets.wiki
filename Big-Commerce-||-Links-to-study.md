@@ -92,4 +92,23 @@ https://www.youtube.com/watch?v=mdhSLKpTOBY
 https://www.youtube.com/watch?v=SDFh_-Rrnrs
 
 ## Edit Theme Files
-https://www.youtube.com/watch?v=waJ1dg_dAh8
+https://www.youtube.com/watch?v=waJ1dg_dAh8   
+
+## Video 01 The WordPress Opportunity   
+https://drive.google.com/file/d/1dq6Q9FL13VZr6uXzi4Yv6ZMlpD_HfwVq/view
+
+## Videos 02 BC and WordPress vs Woo and WordPress at Scale sales focused   
+https://drive.google.com/file/d/1wC1i_KZH2oNnmApmYFdiFaR8GiSAWeFR/view  
+
+## Video 03 WordPress Plugin Overview
+https://partners.bigcommerce.com/English/Solutions/training/WordPress_Plugin.aspx   
+
+## Video 04 Installing the WordPress Plugin
+https://partners.bigcommerce.com/English/Solutions/training/WordPress_Plugin.aspx   
+
+## Video 05 Settings in the WordPress Plugin
+https://partners.bigcommerce.com/English/Solutions/training/WordPress_Plugin.aspx   
+
+## Video 06 Products in the WordPress Plugin
+https://partners.bigcommerce.com/English/Solutions/training/WordPress_Plugin.aspx   
+

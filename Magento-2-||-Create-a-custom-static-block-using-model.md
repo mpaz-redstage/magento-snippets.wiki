@@ -18,6 +18,7 @@ src/app/code/Redstage/CheckoutStaticBlock/etc/frontend/di.xml:9
 </config>
 ```
 
+src/app/code/Redstage/CheckoutStaticBlock/Model/ConfigProvider.php:18
 ```php
 <?php
 /**

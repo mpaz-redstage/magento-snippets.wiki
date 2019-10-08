@@ -88,6 +88,7 @@ src/app/code/Redstage/CheckoutStaticBlock/view/frontend/web/template/before-form
 <!-- /ko  -->
 ```
 
+src/app/code/Redstage/CheckoutStaticBlock/view/frontend/requirejs-config.js:11
 ```js
 /**
  * Copyright © 2016 Magento. All rights reserved.

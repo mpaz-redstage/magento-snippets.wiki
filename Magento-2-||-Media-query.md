@@ -1,4 +1,4 @@
-```css
+```less
 //
 //  Common (Both desktop and mobile)
 //  _____________________________________________

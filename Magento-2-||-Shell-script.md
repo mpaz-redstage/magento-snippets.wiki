@@ -1,3 +1,5 @@
+`php -f test.php`
+
 ```php
 <?php
 use Magento\Framework\App\Bootstrap;

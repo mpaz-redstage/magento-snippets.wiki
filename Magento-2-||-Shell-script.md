@@ -17,8 +17,8 @@ $objectManager = \Magento\Framework\App\ObjectManager::getInstance();
 $state = $objectManager->get('Magento\Framework\App\State');
 $state->setAreaCode(\Magento\Framework\App\Area::AREA_GLOBAL);
 ​
-/*Example: Test a cron*/
+/**Example: Test a cron*/
 $cronObject = $objectManager->create('Redstage\Booking\Cron\Mail');
 $cronObject->execute();
-/*Example: Test a cron*/
+/**Example: Test a cron*/
 ```

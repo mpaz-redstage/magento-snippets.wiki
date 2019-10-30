@@ -1,4 +1,4 @@
-```
+```sql
 SET FOREIGN_KEY_CHECKS = 0;
 TRUNCATE magento.momentisinventory_inventory_update;
 DELETE FROM magento.quote;

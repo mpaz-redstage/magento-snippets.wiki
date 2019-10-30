@@ -1,6 +1,6 @@
 ```sql
 SET FOREIGN_KEY_CHECKS = 0;
-TRUNCATE magento.momentisinventory_inventory_update;
+TRUNCATE magento.momentisinventory_inventory_update; #it’s used to log the import status of the inventory CSV from the Momentis Integration
 DELETE FROM magento.quote;
 DELETE FROM magento.quote_id_mask;
 DELETE FROM magento.quote_shipping_rate;

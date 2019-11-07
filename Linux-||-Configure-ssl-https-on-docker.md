@@ -1,5 +1,5 @@
-1 - config port 443 on docker-compose and  restart your docker
-2 - run as SUDO on docker
+1 - config port 443 on docker-compose and  restart your docker   
+2 - run as SUDO on docker  
 	create the folder ssl on /etc/apache2/ssl/
 	open the folder /etc/apache2/ssl/
 	and run:

@@ -1,3 +1,4 @@
+```php
 <?PHP
 $sender = 'mauriciopazdev@gmail.com';
 $recipient = 'mauriciopazdev@gmail.com';
@@ -12,3 +13,4 @@ else
 {
 	    echo "Error: Message not accepted";
 }
+```

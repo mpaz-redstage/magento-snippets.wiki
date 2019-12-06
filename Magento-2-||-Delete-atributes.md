@@ -1,3 +1,4 @@
+```php
 <?php
 use Magento\Framework\App\Bootstrap;
 require __DIR__ . '/app/bootstrap.php';
@@ -17,3 +18,4 @@ $options['value'][$option['value']] = true;
 
 $eavSetup = $object_Manager->get('\Magento\Eav\Setup\EavSetup');
 $eavSetup->addAttributeOption($options);
+```

@@ -9,3 +9,6 @@ sudo chown -R $(id -u):$(id -g) .
 ```
 docker exec -it sbsbattery_db_1 bash
 ```
+## Activate sockets on docker
+docker-php-ext-install sockets
+

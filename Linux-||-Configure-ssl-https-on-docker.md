@@ -42,4 +42,6 @@ and
 - reload apache
 `service apache2 reload`
 
+If you see this error when you try to load the store on browser: `NET::ERR_CERT_AUTHORITY_INVALID`
+you need to click on Advanced and select that you accept the risks
 

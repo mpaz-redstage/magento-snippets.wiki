@@ -15,8 +15,6 @@
 <VirtualHost *:80>
   ServerAdmin admin@yourdomain.com
   DocumentRoot /var/www/html/
-#  ServerName dev.local
-#  ServerAlias www.dev.local
   <Directory /var/www/html/>
   Options FollowSymLinks
   AllowOverride All

@@ -1,3 +1,4 @@
+```php
 <?php
 /**
  * @copyright: Copyright © 2017 Firebear Studio. All rights reserved.
@@ -96,3 +97,4 @@ class ReindexProductISkuCommand  extends Command
         }
     }
 }
+```

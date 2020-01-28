@@ -32,8 +32,6 @@
    SSLEngine on
    SSLCertificateFile /etc/apache2/ssl/apache.crt
    SSLCertificateKeyFile /etc/apache2/ssl/apache.key
-#  ServerName dev.local
-#  ServerAlias www.dev.local
   <Directory /var/www/html/>
   Options FollowSymLinks
   AllowOverride All

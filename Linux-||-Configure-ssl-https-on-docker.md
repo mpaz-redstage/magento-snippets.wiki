@@ -1,17 +1,20 @@
-1 - config port 443 on docker-compose and  restart your docker   
-2 - run as SUDO on docker  
+* - config port 443 on docker-compose and  restart your docker   
+*  - run as SUDO on docker
 	create the folder ssl on /etc/apache2/ssl/
 	open the folder /etc/apache2/ssl/
 	and run:
-	openssl req –new –newkey rsa:2048 –nodes –keyout server.key –out server.csr
-
+	```
+        openssl req –new –newkey rsa:2048 –nodes –keyout server.key –out server.csr
+        ```
+        ```
 	sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/apache2/ssl/apache.key -out /etc/apache2/ssl/apache.crt
+        ```
 
-	enable ssl on docker:
-	`a2enmod ssl`
+* - enable ssl on docker:
+`a2enmod ssl`
 
-	create vhost for ssl:
-
+create vhost for ssl:
+```
 <VirtualHost *:80>
   ServerAdmin admin@yourdomain.com
   DocumentRoot /var/www/html/
@@ -41,6 +44,7 @@
   ErrorLog /var/log/apache2/magento-error_log
   CustomLog /var/log/apache2/magento-access_log common
 </VirtualHost>
+```
 
 reload apache
 `service apache2 reload`

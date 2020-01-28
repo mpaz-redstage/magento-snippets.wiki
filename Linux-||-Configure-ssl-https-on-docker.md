@@ -2,7 +2,7 @@
 - run as SUDO on docker
 - create the folder ssl on /etc/apache2/ssl/
 - open the folder /etc/apache2/ssl/ and run:
-`openssl req –new –newkey rsa:2048 –nodes –keyout server.key –out server.csr`
+`openssl req –new –newkey rsa:2048 –nodes –keyout server.key –out server.csr`  
 `sudo openssl req -x509 -nodes -days 365 -newkey rsa:2048 -keyout /etc/apache2/ssl/apache.key -out /etc/apache2/ssl/apache.crt`
 - enable ssl on docker:
 `a2enmod ssl`

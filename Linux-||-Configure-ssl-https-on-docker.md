@@ -1,3 +1,5 @@
+This procedure works with the images `viniciusbord9/magento1` and `viniciusbord9/magento2`
+
 - config port 443 on docker-compose and  restart your docker   
 - run as SUDO on docker
 - create the folder ssl on /etc/apache2/ssl/

@@ -1,0 +1,1 @@
+`<?php var_dump($block->getLayout()->getUpdate()->getHandles());die; ?>`

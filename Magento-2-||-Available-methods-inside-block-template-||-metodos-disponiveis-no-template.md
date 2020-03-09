@@ -1,3 +1,4 @@
+```
 Quais metodos mais comuns estão disponíveis em $block?
 getRootDirectory()
 getMediaDirectory()
@@ -19,3 +20,4 @@ escapeCss($string)
 stripTags($data, $$allowableTags = null, $allowHtmlEntries  false)
 escapeUrl($string)
 getVar($name, $module = null) locates a value from the theme’s etc/view.xml
+```

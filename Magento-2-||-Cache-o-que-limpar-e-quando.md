@@ -1,3 +1,5 @@
+Todas as opções aqui são levadas em consideração que o modo development está ativado.
+
 ## Layoux xml:  
 `exemplo: app/code/Redstage/Cars/view/frontend/layout/redstage_fusca_fusca_index.xml   `
 

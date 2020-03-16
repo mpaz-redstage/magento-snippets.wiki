@@ -1,10 +1,10 @@
-# Layoux xml:  
+## Layoux xml:  
 `exemplo: app/code/Redstage/Cars/view/frontend/layout/redstage_fusca_fusca_index.xml   `
 
 limpar config   
 `magento c:f config`
 
-# Arquivos templates/file.phtml (arquivos de template phtml):     
+## Arquivos templates/file.phtml (arquivos de template phtml):     
 `Não precisa limpar cache   `
 
 Testei:

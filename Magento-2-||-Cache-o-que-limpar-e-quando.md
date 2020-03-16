@@ -14,3 +14,5 @@ Testei:
 ## Arquivos PHTML - templates/file.phtml (arquivos de template phtml):     
 `Não precisa limpar cache`
 
+## Ao criar um novo tema:
+`Não precisa limpar cache`

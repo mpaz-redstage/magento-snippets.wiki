@@ -1,0 +1,12 @@
+# Layoux xml:  
+`exemplo: app/code/Redstage/Cars/view/frontend/layout/redstage_fusca_fusca_index.xml   `
+
+limpar config   
+`magento c:f config`
+
+# Arquivos templates/file.phtml (arquivos de template phtml):     
+`Não precisa limpar cache   `
+
+Testei:
+- Caso crie uma nova classe Block, e voce chame ela no layout xml, voce só precisa limpar o config mesmo `c:f config`, a classe block continuara funcionando sem precisar limpar cache.
+- Caso voce crie um novo template de phtml templates/fusca/fusca.phtml, voce só precisa limpar o config mesmo `c:f config` também, assim como o block php.

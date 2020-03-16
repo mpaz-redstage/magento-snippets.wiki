@@ -11,6 +11,6 @@ Testei:
 - Caso voce crie um novo template de phtml templates/fusca/fusca.phtml, voce só precisa limpar o config mesmo `c:f config` também, assim como o block php.
 - Caso crie uma nova variável no block php, no construtor, nao precisa limpar cache também
 
-## Arquivos templates/file.phtml (arquivos de template phtml):     
+## Arquivos PHTML - templates/file.phtml (arquivos de template phtml):     
 `Não precisa limpar cache`
 

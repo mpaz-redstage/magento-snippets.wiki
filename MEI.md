@@ -1,0 +1,1 @@
+http://www.portaldoempreendedor.gov.br/temas/ja-sou/servicos/emitir-certificado-cnpj-ccmei/certificado-cnpj

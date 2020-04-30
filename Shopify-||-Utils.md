@@ -1,0 +1,1 @@
+https://ui-elements-generator.myshopify.com/pages/line-item-property

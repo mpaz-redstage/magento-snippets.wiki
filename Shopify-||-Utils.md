@@ -18,3 +18,5 @@ variable will output the currently rendered template minus
 the .liquid extension. It’s a neat way to be doubly sure your
 templates are working as expected.
 ```
+
+https://www.shopify.com/partners/blog/live-reload-shopify-sass

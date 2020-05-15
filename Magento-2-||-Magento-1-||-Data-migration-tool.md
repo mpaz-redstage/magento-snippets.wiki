@@ -12,3 +12,4 @@ no phpmyadmin, entrar em variaveis, e buscar por:
 wait timeout -> de 600 pra 6000
 max allowed packet -> alterar para 1.073.741.824
 
+bin/magento migrate:data -r -a /var/www/html/vendor/magento/data-migration-tool/etc/opensource-to-opensource/1.7.0.2/config.xml

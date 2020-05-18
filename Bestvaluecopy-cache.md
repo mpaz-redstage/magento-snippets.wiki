@@ -1,0 +1,1 @@
+/usr/share/stratus/cli cache.all.clear

@@ -1,3 +1,4 @@
+https://docs.microsoft.com/pt-br/microsoftteams/platform/webhooks-and-connectors/how-to/connectors-using
 ```
 #!/bin/bash
 # bash script to send messages to Microsoft Teams.

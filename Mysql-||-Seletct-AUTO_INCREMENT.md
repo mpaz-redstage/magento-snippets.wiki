@@ -1,0 +1,1 @@
+`SELECT AUTO_INCREMENT FROM information_schema.TABLES WHERE TABLE_SCHEMA = "zxeubv5vrw6e2_stg" AND TABLE_NAME = "store_website"`
